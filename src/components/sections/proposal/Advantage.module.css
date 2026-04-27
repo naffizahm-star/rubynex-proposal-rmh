@@ -1,0 +1,148 @@
+.section {
+  padding: 88px 24px;
+  background: var(--color-white);
+}
+
+.sectionInner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.accentBar {
+  width: 48px;
+  height: 4px;
+  background: var(--color-red);
+  border-radius: 2px;
+  margin: 0 auto 20px;
+}
+
+.sectionHeader h2 {
+  font-family: var(--font-dm-serif), serif;
+  font-size: clamp(34px, 4vw, 50px);
+  color: var(--color-text);
+  margin-bottom: 14px;
+}
+
+.sectionSub {
+  font-size: 16px;
+  color: #999;
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.65;
+}
+
+.advGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.advCard {
+  border-radius: 28px;
+  padding: 36px;
+  transition: transform 0.22s, box-shadow 0.22s;
+}
+
+.advCardLight {
+  background: var(--color-white);
+  border: 1.5px solid var(--color-grey);
+}
+
+.advCardDark {
+  background: var(--color-dark);
+  border: 1.5px solid var(--color-dark);
+}
+
+.advCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+}
+
+.advCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.advAvatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.advTitle {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.advSub {
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.advList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.advItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.advIcon {
+  font-size: 14px;
+  margin-top: 1px;
+  flex-shrink: 0;
+  width: 20px;
+}
+
+.advItemTitle {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.advItemSub {
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.advFooter {
+  margin-top: 28px;
+  border-radius: 16px;
+  padding: 14px;
+  text-align: center;
+}
+
+.advFooterLabel {
+  font-size: 11px;
+}
+
+.advFooterVal {
+  font-family: var(--font-dm-serif), serif;
+  font-size: 24px;
+  margin-top: 4px;
+}
+
+@media (max-width: 900px) {
+  .advGrid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .section { padding: 60px 20px; }
+}

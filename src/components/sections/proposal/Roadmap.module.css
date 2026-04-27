@@ -1,0 +1,151 @@
+.section {
+  padding: 88px 24px;
+  background: var(--color-bg);
+}
+
+.sectionInner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.accentBar {
+  width: 48px;
+  height: 4px;
+  background: var(--color-red);
+  border-radius: 2px;
+  margin: 0 auto 20px;
+}
+
+.sectionHeader h2 {
+  font-family: var(--font-dm-serif), serif;
+  font-size: clamp(34px, 4vw, 50px);
+  color: var(--color-text);
+  margin-bottom: 14px;
+}
+
+.sectionSub {
+  font-size: 16px;
+  color: #999;
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.65;
+}
+
+.phaseGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.phaseCard {
+  border-radius: 28px;
+  padding: 36px;
+  transition: transform 0.22s, box-shadow 0.22s;
+}
+
+.phaseCardLight {
+  background: var(--color-white);
+  border: 1px solid var(--color-grey);
+}
+
+.phaseCardDark {
+  background: var(--color-dark);
+}
+
+.phaseCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+}
+
+.phaseNum {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-dm-serif), serif;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.phaseTag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.phaseH {
+  font-family: var(--font-dm-serif), serif;
+  font-size: 26px;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+
+.phaseBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.phaseList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.phaseItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.phaseArrow {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.phaseFoot {
+  margin-top: 24px;
+  border-radius: 14px;
+  padding: 12px;
+  text-align: center;
+}
+
+.phaseFootLabel {
+  font-size: 11px;
+  color: var(--color-text-lighter);
+}
+
+.phaseFootVal {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+@media (max-width: 900px) {
+  .phaseGrid { grid-template-columns: 1fr; }
+}

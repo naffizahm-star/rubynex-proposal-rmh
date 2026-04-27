@@ -1,0 +1,29 @@
+.btn {
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-block;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.btnPrimary {
+  background: var(--color-red);
+  color: var(--color-white);
+  box-shadow: 0 6px 20px rgba(218, 41, 28, 0.28);
+}
+
+.btnPrimary:hover {
+  background: var(--color-red-dark);
+  transform: translateY(-2px);
+}
+
+.btnSecondary {
+  background: var(--color-white);
+  color: #555;
+  border: 1.5px solid var(--color-grey);
+}
+
+.btnSecondary:hover {
+  border-color: #999;
+}

@@ -1,0 +1,315 @@
+.hero {
+  background: linear-gradient(135deg, #fff 0%, #fef9f0 45%, #fff5f5 100%);
+  padding: 80px 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(218, 41, 28, 0.07) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.heroInner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.heroBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 28px;
+  background: linear-gradient(90deg, #FFC72C 0%, #ffe97a 50%, #FFC72C 100%);
+  background-size: 200% auto;
+  animation: shimmer 3s linear infinite;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.heroDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-red);
+  display: inline-block;
+  animation: pulse 2s infinite;
+}
+
+.heroContent h1 {
+  font-family: var(--font-dm-serif), serif;
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.12;
+  color: var(--color-text);
+  margin-bottom: 22px;
+}
+
+.red { color: var(--color-red); }
+
+.heroContent p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--color-text-light);
+  margin-bottom: 36px;
+  max-width: 440px;
+}
+
+.heroBtns {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+
+.btnRed {
+  background: var(--color-red);
+  color: var(--color-white);
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(218, 41, 28, 0.28);
+  transition: background 0.2s, transform 0.15s;
+  display: inline-block;
+}
+
+.btnRed:hover {
+  background: var(--color-red-dark);
+  transform: translateY(-2px);
+}
+
+.btnOutline {
+  background: var(--color-white);
+  color: #555;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1.5px solid var(--color-grey);
+  transition: border-color 0.2s;
+  display: inline-block;
+}
+
+.btnOutline:hover { border-color: #999; }
+
+.heroStats {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.stat {
+  padding: 0 28px 0 0;
+}
+
+.stat + .stat {
+  padding: 0 28px;
+  border-left: 1px solid #e0e0e0;
+}
+
+.stat:last-child { padding-right: 0; }
+
+.statNum {
+  font-family: var(--font-dm-serif), serif;
+  font-size: 30px;
+  color: var(--color-text);
+}
+
+.statLabel {
+  font-size: 11px;
+  color: var(--color-text-lighter);
+  margin-top: 2px;
+}
+
+/* Hero card */
+.heroCardWrap {
+  position: relative;
+  padding: 20px;
+}
+
+.heroCard {
+  background: var(--color-white);
+  border-radius: 28px;
+  padding: 32px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.1);
+  border: 1px solid #f0f0f0;
+  animation: float 4s ease-in-out infinite;
+}
+
+.heroCardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.hcTo {
+  font-size: 11px;
+  color: var(--color-text-lighter);
+  margin-bottom: 3px;
+}
+
+.hcName {
+  font-family: var(--font-dm-serif), serif;
+  font-size: 20px;
+  color: var(--color-text);
+}
+
+.hcRole {
+  font-size: 11px;
+  color: var(--color-text-lighter);
+}
+
+.hcIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: rgba(218, 41, 28, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.hcLine {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--color-bg);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+}
+
+.hcLineIcon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.hcLineTitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.hcLineSub {
+  font-size: 11px;
+  color: var(--color-text-lighter);
+}
+
+.hcLineHrs {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-red);
+  margin-left: auto;
+  white-space: nowrap;
+  padding-left: 8px;
+}
+
+.hcTotal {
+  background: var(--color-dark);
+  border-radius: 16px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.hcTotalLabel {
+  font-size: 11px;
+  color: #666;
+  margin-bottom: 2px;
+}
+
+.hcTotalAmount {
+  font-family: var(--font-dm-serif), serif;
+  font-size: 26px;
+  color: var(--color-white);
+}
+
+.hcRate {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-yellow);
+}
+
+.hcBadge1 {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  background: var(--color-white);
+  border-radius: 16px;
+  padding: 10px 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  border: 1px solid #f0f0f0;
+}
+
+.hcBadge1Label {
+  font-size: 10px;
+  color: var(--color-text-lighter);
+}
+
+.hcBadge1Val {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.hcBadge2 {
+  position: absolute;
+  bottom: -14px;
+  left: -14px;
+  background: var(--color-red);
+  border-radius: 16px;
+  padding: 10px 16px;
+  box-shadow: 0 8px 24px rgba(218, 41, 28, 0.3);
+}
+
+.hcBadge2Label {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.hcBadge2Val {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-white);
+}
+
+@media (max-width: 900px) {
+  .heroInner { grid-template-columns: 1fr; }
+  .heroCardWrap { display: none; }
+  .heroStats { flex-wrap: wrap; gap: 16px; }
+  .stat, .stat + .stat { padding: 0; border: none; }
+  .heroStats .stat {
+    padding-right: 24px;
+    border-right: 1px solid #e0e0e0;
+  }
+  .heroStats .stat:last-child {
+    border-right: none;
+    padding-right: 0;
+  }
+}
